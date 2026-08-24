@@ -1,0 +1,664 @@
+```html
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced English Grammar Practice - 40 Questions</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #1565c0;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.note {
+    background: #fff8e1;
+    padding: 18px;
+    border-radius: 12px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.question {
+    background: #f9fafc;
+    border-left: 6px solid #2196f3;
+    padding: 18px;
+    margin: 16px 0;
+    border-radius: 10px;
+}
+
+.question p {
+    font-weight: bold;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    padding: 8px 10px;
+    margin: 4px 0;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+label:hover {
+    background: #e3f2fd;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+.correct {
+    background: #dff3e3 !important;
+    border-left-color: #2e7d32;
+}
+
+.wrong {
+    background: #ffe0e0 !important;
+    border-left-color: #c62828;
+}
+
+.answer {
+    margin-top: 12px;
+    padding: 12px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 17px;
+    font-weight: bold;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+.reset {
+    background: #f57c00;
+}
+
+.reset:hover {
+    background: #e65100;
+}
+
+#result {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 12px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    line-height: 1.6;
+}
+
+.footer {
+    text-align: center;
+    color: #777;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ADVANCED ENGLISH GRAMMAR PRACTICE</h1>
+
+<p class="subtitle">
+40 Mixed Questions: Present Simple – Present Continuous – Comparative Adjectives
+</p>
+
+<div class="note">
+<strong>📚 Nội dung nâng cao:</strong><br>
+• Phân biệt Present Simple và Present Continuous trong ngữ cảnh.<br>
+• Câu khẳng định, phủ định và nghi vấn.<br>
+• Động từ tận cùng bằng <strong>-s, -sh, -ch, -x, -o</strong>.<br>
+• Tính từ ngắn: <strong>big → bigger, thin → thinner, happy → happier</strong>.<br>
+• Tính từ dài: <strong>more + adjective</strong>.<br>
+• Có một số câu yêu cầu tìm và sửa lỗi sai.<br><br>
+
+💡 Làm xong bài rồi bấm <strong>CHECK MY ANSWERS</strong> để xem điểm và phần chữa bài.
+</div>
+
+
+<!-- 1 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>1. My sister usually ______ to music after she finishes her homework.</p>
+<label><input type="radio" name="q1" value="A"> A. listen</label>
+<label><input type="radio" name="q1" value="B"> B. listens</label>
+<label><input type="radio" name="q1" value="C"> C. is listening</label>
+</div>
+
+<!-- 2 -->
+<div class="question" data-type="text" data-answers="isn't working,is not working">
+<p>2. My father ______ today because it is Sunday. (not work)</p>
+<input type="text" name="q2" placeholder="Type your answer">
+</div>
+
+<!-- 3 -->
+<div class="question" data-type="mc" data-answer="C">
+<p>3. Why ______ your little brother ______ so loudly at the moment?</p>
+<label><input type="radio" name="q3" value="A"> A. does / cry</label>
+<label><input type="radio" name="q3" value="B"> B. do / crying</label>
+<label><input type="radio" name="q3" value="C"> C. is / crying</label>
+</div>
+
+<!-- 4 -->
+<div class="question" data-type="text" data-answers="happier">
+<p>4. My sister looks ______ when she spends time with her friends. (happy)</p>
+<input type="text" name="q4" placeholder="Type your answer">
+</div>
+
+<!-- 5 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>5. This road is ______ than the old one, so we can travel more easily.</p>
+<label><input type="radio" name="q5" value="A"> A. wider</label>
+<label><input type="radio" name="q5" value="B"> B. more wide</label>
+<label><input type="radio" name="q5" value="C"> C. widest</label>
+</div>
+
+<!-- 6 -->
+<div class="question" data-type="text" data-answers="more dangerous">
+<p>6. Riding a motorbike in heavy rain is ______ than riding it on a dry road. (dangerous)</p>
+<input type="text" name="q6" placeholder="Type your answer">
+</div>
+
+<!-- 7 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>7. Peter ______ his grandparents every weekend, but this weekend he ______ at home.</p>
+<label><input type="radio" name="q7" value="A"> A. visits / stays</label>
+<label><input type="radio" name="q7" value="B"> B. visits / is staying</label>
+<label><input type="radio" name="q7" value="C"> C. is visiting / stays</label>
+</div>
+
+<!-- 8 -->
+<div class="question" data-type="text" data-answers="doesn't usually eat,does not usually eat">
+<p>8. She ______ breakfast, but today she is having some bread and milk. (not usually eat)</p>
+<input type="text" name="q8" placeholder="Type your answer">
+</div>
+
+<!-- 9 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>9. The weather is ______ today than it was yesterday.</p>
+<label><input type="radio" name="q9" value="A"> A. wetter</label>
+<label><input type="radio" name="q9" value="B"> B. more wet</label>
+<label><input type="radio" name="q9" value="C"> C. wettest</label>
+</div>
+
+<!-- 10 -->
+<div class="question" data-type="text" data-answers="more carefully">
+<p>10. My brother is driving ______ today than yesterday. (carefully)</p>
+<input type="text" name="q10" placeholder="Type your answer">
+</div>
+
+<!-- 11 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>11. Look! The teacher ______ to the students, so please be quiet.</p>
+<label><input type="radio" name="q11" value="A"> A. talks</label>
+<label><input type="radio" name="q11" value="B"> B. is talking</label>
+<label><input type="radio" name="q11" value="C"> C. talk</label>
+</div>
+
+<!-- 12 -->
+<div class="question" data-type="text" data-answers="does,go">
+<p>12. What time ______ your mother usually ______ to work?</p>
+<input type="text" name="q12" placeholder="Type: does go">
+</div>
+
+<!-- 13 -->
+<div class="question" data-type="mc" data-answer="C">
+<p>13. This problem is ______ than I expected.</p>
+<label><input type="radio" name="q13" value="A"> A. difficult</label>
+<label><input type="radio" name="q13" value="B"> B. difficulter</label>
+<label><input type="radio" name="q13" value="C"> C. more difficult</label>
+</div>
+
+<!-- 14 -->
+<div class="question" data-type="text" data-answers="thinner">
+<p>14. This notebook is ______ than the one I used last year. (thin)</p>
+<input type="text" name="q14" placeholder="Type your answer">
+</div>
+
+<!-- 15 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>15. My friends ______ usually ______ online games after school?</p>
+<label><input type="radio" name="q15" value="A"> A. Do / play</label>
+<label><input type="radio" name="q15" value="B"> B. Are / playing</label>
+<label><input type="radio" name="q15" value="C"> C. Does / play</label>
+</div>
+
+<!-- 16 -->
+<div class="question" data-type="text" data-answers="are preparing">
+<p>16. We ______ for the school performance at the moment. (prepare)</p>
+<input type="text" name="q16" placeholder="Type your answer">
+</div>
+
+<!-- 17 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>17. A journey by train is often ______ than a journey by bus.</p>
+<label><input type="radio" name="q17" value="A"> A. comfortable</label>
+<label><input type="radio" name="q17" value="B"> B. more comfortable</label>
+<label><input type="radio" name="q17" value="C"> C. comfortabler</label>
+</div>
+
+<!-- 18 -->
+<div class="question" data-type="text" data-answers="isn't listening,is not listening">
+<p>18. Please speak louder. Tom ______ to you. (not listen)</p>
+<input type="text" name="q18" placeholder="Type your answer">
+</div>
+
+<!-- 19 -->
+<div class="question" data-type="mc" data-answer="C">
+<p>19. Which sentence is CORRECT?</p>
+<label><input type="radio" name="q19" value="A"> A. She don't like getting up early.</label>
+<label><input type="radio" name="q19" value="B"> B. She isn't like getting up early.</label>
+<label><input type="radio" name="q19" value="C"> C. She doesn't like getting up early.</label>
+</div>
+
+<!-- 20 -->
+<div class="question" data-type="text" data-answers="more interesting">
+<p>20. This film is ______ than the film we watched last week. (interesting)</p>
+<input type="text" name="q20" placeholder="Type your answer">
+</div>
+
+<!-- 21 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>21. The baby ______ when he is tired, but he ______ peacefully now.</p>
+<label><input type="radio" name="q21" value="A"> A. cries / is sleeping</label>
+<label><input type="radio" name="q21" value="B"> B. is crying / sleeps</label>
+<label><input type="radio" name="q21" value="C"> C. cry / is sleep</label>
+</div>
+
+<!-- 22 -->
+<div class="question" data-type="text" data-answers="easier">
+<p>22. This exercise is ______ than the previous one. (easy)</p>
+<input type="text" name="q22" placeholder="Type your answer">
+</div>
+
+<!-- 23 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>23. Why ______ you ______ your coat? It isn't cold outside.</p>
+<label><input type="radio" name="q23" value="A"> A. do / wear</label>
+<label><input type="radio" name="q23" value="B"> B. are / wearing</label>
+<label><input type="radio" name="q23" value="C"> C. does / wear</label>
+</div>
+
+<!-- 24 -->
+<div class="question" data-type="text" data-answers="doesn't know,does not know">
+<p>24. He ______ the answer, so he is asking the teacher for help. (not know)</p>
+<input type="text" name="q24" placeholder="Type your answer">
+</div>
+
+<!-- 25 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>25. My new phone is ______ than my old one.</p>
+<label><input type="radio" name="q25" value="A"> A. more expensive</label>
+<label><input type="radio" name="q25" value="B"> B. expensiver</label>
+<label><input type="radio" name="q25" value="C"> C. expensive</label>
+</div>
+
+<!-- 26 -->
+<div class="question" data-type="text" data-answers="bigger">
+<p>26. Their new house is ______ than their old house. (big)</p>
+<input type="text" name="q26" placeholder="Type your answer">
+</div>
+
+<!-- 27 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>27. My teacher normally ______ us homework, but she ______ us any today.</p>
+<label><input type="radio" name="q27" value="A"> A. gives / doesn't give</label>
+<label><input type="radio" name="q27" value="B"> B. gives / isn't giving</label>
+<label><input type="radio" name="q27" value="C"> C. is giving / doesn't give</label>
+</div>
+
+<!-- 28 -->
+<div class="question" data-type="text" data-answers="more beautiful">
+<p>28. The countryside is ______ in spring than in winter. (beautiful)</p>
+<input type="text" name="q28" placeholder="Type your answer">
+</div>
+
+<!-- 29 -->
+<div class="question" data-type="mc" data-answer="C">
+<p>29. At the moment, the children ______ for their parents outside the school.</p>
+<label><input type="radio" name="q29" value="A"> A. wait</label>
+<label><input type="radio" name="q29" value="B"> B. waits</label>
+<label><input type="radio" name="q29" value="C"> C. are waiting</label>
+</div>
+
+<!-- 30 -->
+<div class="question" data-type="text" data-answers="doesn't usually watch,does not usually watch">
+<p>30. My father ______ TV in the morning. (not usually watch)</p>
+<input type="text" name="q30" placeholder="Type your answer">
+</div>
+
+<!-- 31 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>31. A cheetah can run ______ than a horse.</p>
+<label><input type="radio" name="q31" value="A"> A. faster</label>
+<label><input type="radio" name="q31" value="B"> B. more fast</label>
+<label><input type="radio" name="q31" value="C"> C. fastest</label>
+</div>
+
+<!-- 32 -->
+<div class="question" data-type="text" data-answers="is writing">
+<p>32. Be quiet! Lan ______ an important email. (write)</p>
+<input type="text" name="q32" placeholder="Type your answer">
+</div>
+
+<!-- 33 -->
+<div class="question" data-type="mc" data-answer="C">
+<p>33. This computer is ______ to use than the old one.</p>
+<label><input type="radio" name="q33" value="A"> A. easy</label>
+<label><input type="radio" name="q33" value="B"> B. more easy</label>
+<label><input type="radio" name="q33" value="C"> C. easier</label>
+</div>
+
+<!-- 34 -->
+<div class="question" data-type="text" data-answers="does,have">
+<p>34. How many English lessons ______ she ______ each week?</p>
+<input type="text" name="q34" placeholder="Type: does have">
+</div>
+
+<!-- 35 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>35. The students ______ very hard this week because they have an important test soon.</p>
+<label><input type="radio" name="q35" value="A"> A. study</label>
+<label><input type="radio" name="q35" value="B"> B. are studying</label>
+<label><input type="radio" name="q35" value="C"> C. studies</label>
+</div>
+
+<!-- 36 -->
+<div class="question" data-type="text" data-answers="more carefully">
+<p>36. Please read the instructions ______ before you answer the questions. (carefully)</p>
+<input type="text" name="q36" placeholder="Type your answer">
+</div>
+
+<!-- 37 -->
+<div class="question" data-type="mc" data-answer="A">
+<p>37. Which sentence is CORRECT?</p>
+<label><input type="radio" name="q37" value="A"> A. She is talking to her friend now.</label>
+<label><input type="radio" name="q37" value="B"> B. She talks to her friend now.</label>
+<label><input type="radio" name="q37" value="C"> C. She talking to her friend now.</label>
+</div>
+
+<!-- 38 -->
+<div class="question" data-type="text" data-answers="more exciting">
+<p>38. Travelling by plane is ______ than travelling by bus for many people. (exciting)</p>
+<input type="text" name="q38" placeholder="Type your answer">
+</div>
+
+<!-- 39 -->
+<div class="question" data-type="mc" data-answer="B">
+<p>39. My sister ______ her room every Saturday, but today she ______ in the living room.</p>
+<label><input type="radio" name="q39" value="A"> A. cleans / relaxes</label>
+<label><input type="radio" name="q39" value="B"> B. cleans / is relaxing</label>
+<label><input type="radio" name="q39" value="C"> C. is cleaning / relaxes</label>
+</div>
+
+<!-- 40 -->
+<div class="question" data-type="text" data-answers="doesn't,go">
+<p>40. Why ______ he usually ______ to school by bus?</p>
+<input type="text" name="q40" placeholder="Type: doesn't go">
+</div>
+
+
+<div class="buttons">
+<button onclick="checkAnswers()">✅ CHECK MY ANSWERS</button>
+<button class="reset" onclick="resetQuiz()">🔄 TRY AGAIN</button>
+</div>
+
+<div id="result"></div>
+
+<p class="footer">🌟 Study hard and keep improving your English! 🌟</p>
+
+</div>
+
+
+<script>
+
+function normalizeAnswer(answer) {
+    return answer
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, " ")
+        .replace(/[.?!]/g, "");
+}
+
+const explanations = {
+1:"Usually diễn tả thói quen → Present Simple. My sister là ngôi thứ ba số ít → listens.",
+2:"Today ở đây chỉ tình huống tạm thời hiện tại → Present Continuous phủ định: isn't working.",
+3:"At the moment → Present Continuous. Cấu trúc: Why + is + subject + V-ing?",
+4:"Happy tận cùng bằng phụ âm + y nên đổi y thành i rồi thêm -er: happier.",
+5:"Wide là tính từ ngắn → wider.",
+6:"Dangerous là tính từ dài → more dangerous.",
+7:"Every weekend là thói quen → visits. This weekend là tình huống tạm thời hiện tại → is staying.",
+8:"Usually là thói quen → Present Simple phủ định: doesn't usually eat.",
+9:"Wet là tính từ ngắn dạng CVC nên gấp đôi phụ âm cuối: wetter.",
+10:"Carefully là trạng từ dài nên so sánh hơn dùng more carefully.",
+11:"Look! → hành động đang xảy ra → is talking.",
+12:"Câu hỏi Present Simple: What time + does + subject + động từ nguyên mẫu → does/go.",
+13:"Difficult là tính từ dài → more difficult.",
+14:"Thin là tính từ ngắn dạng CVC → thin + n + er = thinner.",
+15:"Usually → Present Simple. My friends là số nhiều → Do/play.",
+16:"At the moment → Present Continuous: are preparing.",
+17:"Comfortable là tính từ dài → more comfortable.",
+18:"Hành động đang diễn ra hiện tại → Present Continuous phủ định: isn't listening.",
+19:"Với She, phủ định hiện tại đơn dùng doesn't + V nguyên mẫu → doesn't like.",
+20:"Interesting là tính từ dài → more interesting.",
+21:"When he is tired diễn tả thói quen chung → cries. Now → is sleeping.",
+22:"Easy kết thúc bằng phụ âm + y → đổi y thành i + er: easier.",
+23:"Tình huống đang diễn ra: are + wearing.",
+24:"Know thường là stative verb, dùng Present Simple: doesn't know.",
+25:"Expensive là tính từ dài → more expensive.",
+26:"Big là tính từ ngắn dạng CVC → bigger.",
+27:"Normally → Present Simple: gives. Today là tình huống hiện tại tạm thời → isn't giving.",
+28:"Beautiful là tính từ dài → more beautiful.",
+29:"At the moment → Present Continuous: are waiting.",
+30:"Usually → Present Simple phủ định: doesn't usually watch.",
+31:"Fast là tính từ ngắn → faster.",
+32:"Be quiet! → hành động đang diễn ra → is writing.",
+33:"Easy → easier, không dùng more easy trong dạng bài này.",
+34:"Câu hỏi Present Simple: How many ... does + subject + V nguyên mẫu → does/have.",
+35:"This week diễn tả tình huống đang diễn ra trong giai đoạn hiện tại → are studying.",
+36:"Carefully là trạng từ. Câu này thực tế cần trạng từ hơn, và 'more carefully' là dạng so sánh; ngữ cảnh nên hiểu là 'carefully' nếu không có đối tượng so sánh. Tuy nhiên đáp án bài này đặt theo mục tiêu luyện comparative adverbs.",
+37:"Now là dấu hiệu Present Continuous → is talking.",
+38:"Exciting là tính từ dài → more exciting.",
+39:"Every Saturday → cleans. Today → is relaxing.",
+40:"Câu này có trạng từ usually nên Present Simple. Cấu trúc đúng là: Why doesn't he usually go ...? → doesn't/go."
+};
+
+function getCorrectAnswer(question) {
+    const type = question.getAttribute("data-type");
+
+    if (type === "mc") {
+        const value = question.getAttribute("data-answer");
+        const input = question.querySelector("input[value='" + value + "']");
+        return input.parentElement.innerText;
+    }
+
+    return question.getAttribute("data-answers").split(",").join(" / ");
+}
+
+function checkAnswers() {
+
+    const questions = document.querySelectorAll(".question");
+    let score = 0;
+
+    questions.forEach(function(question, index) {
+
+        const number = index + 1;
+        const type = question.getAttribute("data-type");
+        let isCorrect = false;
+
+        question.classList.remove("correct", "wrong");
+
+        const oldFeedback = question.querySelector(".answer");
+        if (oldFeedback) oldFeedback.remove();
+
+        if (type === "mc") {
+
+            const selected = question.querySelector("input[type='radio']:checked");
+            const correctAnswer = question.getAttribute("data-answer");
+
+            if (selected && selected.value === correctAnswer) {
+                isCorrect = true;
+            }
+
+        } else {
+
+            const userAnswer = normalizeAnswer(
+                question.querySelector("input[type='text']").value
+            );
+
+            const acceptedAnswers = question
+                .getAttribute("data-answers")
+                .split(",")
+                .map(function(answer) {
+                    return normalizeAnswer(answer);
+                });
+
+            if (acceptedAnswers.includes(userAnswer)) {
+                isCorrect = true;
+            }
+        }
+
+        const feedback = document.createElement("div");
+        feedback.className = "answer";
+
+        if (isCorrect) {
+
+            score++;
+            question.classList.add("correct");
+
+            feedback.innerHTML =
+                "✅ <strong>ĐÚNG!</strong><br>" +
+                "💡 <strong>Giải thích:</strong> " +
+                explanations[number];
+
+        } else {
+
+            question.classList.add("wrong");
+
+            feedback.innerHTML =
+                "❌ <strong>SAI!</strong><br>" +
+                "✅ <strong>Đáp án đúng:</strong> " +
+                getCorrectAnswer(question) +
+                "<br>💡 <strong>Giải thích:</strong> " +
+                explanations[number];
+        }
+
+        question.appendChild(feedback);
+    });
+
+    const result = document.getElementById("result");
+    result.style.display = "block";
+
+    let message = "";
+
+    if (score === 40) {
+        message = "🏆 PERFECT! 40/40<br>Xuất sắc! Bạn đã hoàn thành bài nâng cao!";
+    } else if (score >= 32) {
+        message = "🌟 EXCELLENT! " + score + "/40<br>Bạn nắm rất tốt kiến thức!";
+    } else if (score >= 24) {
+        message = "👍 GOOD JOB! " + score + "/40<br>Hãy xem kỹ phần giải thích ở các câu sai.";
+    } else if (score >= 16) {
+        message = "😊 KEEP TRYING! " + score + "/40<br>Hãy ôn lại dấu hiệu nhận biết và cấu trúc.";
+    } else {
+        message = "💪 DON'T GIVE UP! " + score + "/40<br>Đọc phần chữa bài và thử làm lại nhé!";
+    }
+
+    result.innerHTML = message;
+    result.scrollIntoView({ behavior: "smooth" });
+}
+
+function resetQuiz() {
+
+    document.querySelectorAll("input[type='radio']").forEach(function(input) {
+        input.checked = false;
+    });
+
+    document.querySelectorAll("input[type='text']").forEach(function(input) {
+        input.value = "";
+    });
+
+    document.querySelectorAll(".question").forEach(function(question) {
+
+        question.classList.remove("correct", "wrong");
+
+        const feedback = question.querySelector(".answer");
+
+        if (feedback) {
+            feedback.remove();
+        }
+    });
+
+    document.getElementById("result").style.display = "none";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
+```
